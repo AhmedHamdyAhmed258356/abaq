@@ -227,6 +227,7 @@ h1,h2,h3{margin:0;font-weight:400}
 }
 .site-foot .mid{justify-self:center}
 .site-foot .fnav{justify-self:end;display:flex;gap:20px}
+.site-foot .note{grid-column:1/-1;margin:0;padding-top:4px;font-size:10.5px;letter-spacing:.055em;color:var(--muted);opacity:.8}
 
 /* ---------- page header (inner pages) ---------- */
 .page-head{padding:clamp(34px,6vh,64px) 0 clamp(22px,3vh,34px);border-bottom:1px solid var(--rule)}
