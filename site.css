@@ -270,11 +270,15 @@ html.leaving body{opacity:0;transition:opacity .22s var(--ease)}
   .lede{font-size:16.5px;line-height:1.95}
   .sec-head{grid-template-columns:1fr;gap:6px}
   .sec-head .aside{display:none}
-  .row{grid-template-columns:34px 1fr auto;gap:8px 12px;padding:20px 0}
-  .row .name{font-size:22px}
-  .row .notes{grid-column:2 / -1;font-size:12.5px}
-  .row .price{font-size:15px}
+  .row{grid-template-columns:30px 1fr auto;gap:6px 10px;padding:20px 0}
+  .row .n{grid-column:1;grid-row:1}
+  .row .name{grid-column:2;grid-row:1;font-size:22px;min-width:0}
+  .row .price{grid-column:3;grid-row:1;font-size:15px;justify-self:end}
+  .row .notes{grid-column:2 / -1;grid-row:2;font-size:12.5px}
   .row .arrow{display:none}
+  .card .cap{gap:12px}
+  .card .cap .nm{min-width:0}
+  .card .cap .pr{flex:none}
   .row:hover .name{transform:none}
   .figcap{font-size:10.5px}
   .page-head{padding:28px 0 20px}
